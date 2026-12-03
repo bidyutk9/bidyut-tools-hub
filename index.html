@@ -1,0 +1,681 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#176b45">
+
+    <title>BIDYUTSCREATIONS | All Tools</title>
+
+    <meta name="description"
+        content="Explore digital tools, calculators, educational applications and productivity utilities by BIDYUTSCREATIONS.">
+
+    <style>
+        :root {
+            --primary: #176b45;
+            --primary-dark: #105437;
+            --light-green: #eaf5ee;
+            --background: #f5f8f6;
+            --white: #ffffff;
+            --text: #1c3025;
+            --muted: #718078;
+            --border: #e2ebe5;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .header {
+            background: var(--white);
+            border-bottom: 1px solid var(--border);
+            padding: 18px 6%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .brand {
+            color: var(--primary);
+            font-size: 21px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+        }
+
+        .tagline {
+            font-size: 11px;
+            color: var(--muted);
+            letter-spacing: 2px;
+        }
+
+        .header-link {
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 65px 20px 45px;
+            background: linear-gradient(135deg, #e7f4eb, #f8fbf8);
+        }
+
+        .hero-label {
+            display: inline-block;
+            background: var(--white);
+            color: var(--primary);
+            padding: 7px 16px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 {
+            font-size: clamp(30px, 5vw, 48px);
+            margin-bottom: 12px;
+            color: var(--primary-dark);
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            color: #64746a;
+            font-size: 15px;
+        }
+
+        .hero .tagline {
+            margin-top: 20px;
+            color: var(--primary);
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 35px 20px 65px;
+        }
+
+        .search-box {
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 15px 20px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: var(--white);
+            font-size: 15px;
+            outline: none;
+        }
+
+        .search-box input:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px #176b4515;
+        }
+
+        .filters {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 35px;
+        }
+
+        .filter-btn {
+            border: 1px solid var(--border);
+            background: var(--white);
+            color: var(--text);
+            padding: 9px 17px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        .section-heading {
+            margin-bottom: 20px;
+        }
+
+        .section-heading h2 {
+            font-size: 23px;
+            color: var(--primary-dark);
+        }
+
+        .section-heading p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .tool-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            transition: 0.25s ease;
+            min-height: 255px;
+        }
+
+        .tool-card:hover {
+            transform: translateY(-5px);
+            border-color: #a8ceb5;
+            box-shadow: 0 10px 30px #173d2510;
+        }
+
+        .tool-icon {
+            width: 52px;
+            height: 52px;
+            border-radius: 13px;
+            background: var(--light-green);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 27px;
+            margin-bottom: 18px;
+        }
+
+        .tool-card h3 {
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        .tool-card p {
+            color: var(--muted);
+            font-size: 13px;
+            flex-grow: 1;
+            margin-bottom: 18px;
+        }
+
+        .category-label {
+            color: var(--primary);
+            font-size: 11px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 7px;
+            letter-spacing: 0.7px;
+        }
+
+        .open-btn {
+            display: block;
+            width: 100%;
+            text-align: center;
+            background: var(--primary);
+            color: white;
+            padding: 11px;
+            border-radius: 9px;
+            font-size: 13px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .open-btn:hover {
+            background: var(--primary-dark);
+        }
+
+        .open-btn.disabled {
+            background: #e9eeeb;
+            color: #849188;
+            cursor: not-allowed;
+        }
+
+        .empty-message {
+            display: none;
+            text-align: center;
+            padding: 40px;
+            color: var(--muted);
+            grid-column: 1 / -1;
+        }
+
+        .about {
+            background: var(--white);
+            border: 1px solid var(--border);
+            padding: 35px 25px;
+            border-radius: 16px;
+            text-align: center;
+            margin-top: 55px;
+        }
+
+        .about h2 {
+            color: var(--primary-dark);
+            margin-bottom: 12px;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: auto;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        footer {
+            background: #123d2b;
+            color: white;
+            text-align: center;
+            padding: 27px 15px;
+            font-size: 13px;
+        }
+
+        footer p + p {
+            margin-top: 6px;
+            color: #c3d7ca;
+        }
+
+        @media (max-width: 850px) {
+            .tools-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 550px) {
+            .tools-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .hero {
+                padding: 45px 18px;
+            }
+
+            .container {
+                padding: 25px 15px 45px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+        <div>
+            <div class="brand">BIDYUTSCREATIONS</div>
+            <div class="tagline">CREATE • INSPIRE • GROW</div>
+        </div>
+
+        <a class="header-link"
+           href="https://github.com/bidyutk9"
+           target="_blank">
+            Visit GitHub ↗
+        </a>
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="hero">
+        <span class="hero-label">YOUR DIGITAL TOOL COLLECTION</span>
+
+        <h1>All Tools. One Place.</h1>
+
+        <p>
+            Explore a growing collection of useful digital tools,
+            educational applications, calculators and productivity
+            solutions developed by BIDYUTSCREATIONS.
+        </p>
+
+        <div class="tagline">
+            CREATE • INSPIRE • GROW
+        </div>
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="container">
+
+        <!-- SEARCH -->
+
+        <div class="search-box">
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="🔍 Search for a tool..."
+                aria-label="Search tools">
+        </div>
+
+
+        <!-- FILTERS -->
+
+        <div class="filters">
+
+            <button class="filter-btn active"
+                data-category="all">All Tools</button>
+
+            <button class="filter-btn"
+                data-category="education">Education</button>
+
+            <button class="filter-btn"
+                data-category="calendar">Calendar</button>
+
+            <button class="filter-btn"
+                data-category="productivity">Productivity</button>
+
+            <button class="filter-btn"
+                data-category="calculators">Calculators</button>
+
+        </div>
+
+
+        <!-- TOOL DIRECTORY -->
+
+        <div class="section-heading">
+            <h2>Explore Our Tools</h2>
+            <p>Choose a tool and start exploring.</p>
+        </div>
+
+
+        <section class="tools-grid" id="toolsGrid">
+
+            <!-- DIGITAL BOOK READER -->
+
+            <article class="tool-card"
+                data-category="education"
+                data-name="digital book reader reading ebook">
+
+                <div class="tool-icon">📚</div>
+
+                <div class="category-label">Education</div>
+
+                <h3>Digital Book Reader</h3>
+
+                <p>
+                    A multilingual digital reading platform
+                    to import, organise and read your favourite books.
+                </p>
+
+                <a class="open-btn"
+                   href="https://bidyutk9.github.io/digital-book-reader/"
+                   target="_blank">
+                    Open Tool →
+                </a>
+
+            </article>
+
+
+            <!-- ASSAMESE TITHI CALCULATOR -->
+
+            <article class="tool-card"
+                data-category="calendar"
+                data-name="assamese tithi calculator calendar">
+
+                <div class="tool-icon">📅</div>
+
+                <div class="category-label">Calendar</div>
+
+                <h3>Assamese Tithi Calculator</h3>
+
+                <p>
+                    Explore Assamese tithi calculations,
+                    traditional calendar concepts and date information.
+                </p>
+
+                <a class="open-btn"
+                   href="https://bidyutk9.github.io/assamese-tithi-calculator/"
+                   target="_blank">
+                    Open Tool →
+                </a>
+
+            </article>
+
+
+            <!-- ENGLISH LEARNING COMPANION -->
+
+            <article class="tool-card"
+                data-category="education"
+                data-name="english learning companion vocabulary grammar quiz">
+
+                <div class="tool-icon">🎓</div>
+
+                <div class="category-label">Education</div>
+
+                <h3>English Learning Companion</h3>
+
+                <p>
+                    Learn English through vocabulary, grammar,
+                    quizzes, listening and interactive practice
+                    with Assamese and Hindi support.
+                </p>
+
+                <span class="open-btn disabled">
+                    Under Development
+                </span>
+
+            </article>
+
+
+            <!-- AGE CALCULATOR -->
+
+            <article class="tool-card"
+                data-category="calculators"
+                data-name="age date calculator">
+
+                <div class="tool-icon">🎂</div>
+
+                <div class="category-label">Calculators</div>
+
+                <h3>Age & Date Calculator</h3>
+
+                <p>
+                    Calculate age, date differences and
+                    important date-related information.
+                </p>
+
+                <span class="open-btn disabled">
+                    Coming Soon
+                </span>
+
+            </article>
+
+
+            <!-- GROCERY TOOL -->
+
+            <article class="tool-card"
+                data-category="productivity"
+                data-name="grocery tool shopping list">
+
+                <div class="tool-icon">🛒</div>
+
+                <div class="category-label">Productivity</div>
+
+                <h3>Grocery Tool</h3>
+
+                <p>
+                    A convenient digital tool for managing
+                    grocery-related tasks and shopping lists.
+                </p>
+
+                <span class="open-btn disabled">
+                    Under Development
+                </span>
+
+            </article>
+
+
+            <!-- EMPTY SEARCH MESSAGE -->
+
+            <div class="empty-message" id="emptyMessage">
+                No matching tools found. Try another search.
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+
+        <section class="about">
+
+            <h2>About BIDYUTSCREATIONS</h2>
+
+            <p>
+                BIDYUTSCREATIONS is dedicated to creating useful
+                digital experiences, educational resources and
+                innovative web-based applications.
+                This platform brings our growing collection
+                of tools together in one convenient place.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <strong>BIDYUTSCREATIONS</strong>
+
+        <p>Create • Inspire • Grow</p>
+
+        <p>
+            © <span id="year"></span>
+            BIDYUTSCREATIONS. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        const searchInput =
+            document.getElementById("searchInput");
+
+        const cards =
+            document.querySelectorAll(".tool-card");
+
+        const filterButtons =
+            document.querySelectorAll(".filter-btn");
+
+        const emptyMessage =
+            document.getElementById("emptyMessage");
+
+        const toolsGrid =
+            document.getElementById("toolsGrid");
+
+        let activeCategory = "all";
+
+        function filterTools() {
+
+            const searchText =
+                searchInput.value.toLowerCase().trim();
+
+            let visibleCount = 0;
+
+            cards.forEach(card => {
+
+                const name =
+                    card.dataset.name.toLowerCase();
+
+                const title =
+                    card.querySelector("h3")
+                    .textContent.toLowerCase();
+
+                const description =
+                    card.querySelector("p")
+                    .textContent.toLowerCase();
+
+                const category =
+                    card.dataset.category;
+
+                const matchesSearch =
+                    name.includes(searchText) ||
+                    title.includes(searchText) ||
+                    description.includes(searchText);
+
+                const matchesCategory =
+                    activeCategory === "all" ||
+                    category === activeCategory;
+
+                if (matchesSearch && matchesCategory) {
+
+                    card.style.display = "flex";
+                    visibleCount++;
+
+                } else {
+
+                    card.style.display = "none";
+
+                }
+
+            });
+
+            emptyMessage.style.display =
+                visibleCount === 0 ? "block" : "none";
+
+        }
+
+
+        searchInput.addEventListener(
+            "input",
+            filterTools
+        );
+
+
+        filterButtons.forEach(button => {
+
+            button.addEventListener("click", () => {
+
+                filterButtons.forEach(btn =>
+                    btn.classList.remove("active")
+                );
+
+                button.classList.add("active");
+
+                activeCategory =
+                    button.dataset.category;
+
+                filterTools();
+
+            });
+
+        });
+
+
+        document.getElementById("year")
+            .textContent = new Date().getFullYear();
+
+    </script>
+
+</body>
+</html>
