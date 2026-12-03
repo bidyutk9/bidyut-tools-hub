@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0f766e">
+<meta name="theme-color" content="#073b36">
+<meta name="description" content="Discover 16 free digital tools from BIDYUTSCREATIONS. Calculators, learning tools, productivity apps and more.">
 <title>BIDYUTSCREATIONS | Digital Tools Hub</title>
 <meta name="description" content="Explore 16 free digital tools and applications developed by BIDYUTSCREATIONS.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,9 +28,74 @@ main{padding:26px 18px 48px}.toolbar{display:flex;gap:12px;flex-wrap:wrap;align-
 .empty{display:none;text-align:center;padding:40px;color:var(--muted);grid-column:1/-1}
 footer{text-align:center;padding:25px 18px 34px;color:var(--muted);font-size:12px;line-height:1.8}footer strong{color:var(--green2)}
 @media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){header{padding-top:24px}.hero{padding-top:32px}.grid{grid-template-columns:1fr}.tool{min-height:0}.toolbar{align-items:stretch}.search{max-width:none}.filters{width:100%}.filters button{flex:1}}
+
+/* ===== Enhanced visual design ===== */
+:root{--green:#087f70;--green2:#075b52;--ink:#142d2a;--muted:#657976;--bg:#f4f8f7;--line:#dce9e5;--shadow:0 12px 34px rgba(7,65,57,.08)}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(ellipse at 10% 0%,#e5f4ef 0,transparent 34%),var(--bg)}
+header{position:relative;overflow:hidden;background:linear-gradient(120deg,#063f39 0%,#087f70 55%,#11a18b 100%);padding:30px 20px 44px}
+header:before,header:after{content:"";position:absolute;border:1px solid #ffffff20;border-radius:50%;pointer-events:none}
+header:before{width:440px;height:440px;right:-120px;top:-250px}
+header:after{width:300px;height:300px;right:40px;bottom:-240px}
+header .wrap{position:relative;z-index:1}
+.brand{font-size:15px;letter-spacing:2.5px}
+.brand span{font-size:10px}
+.langs button{padding:9px 14px;border-radius:999px;transition:.2s}
+.hero{padding:48px 0 4px;max-width:790px}
+.hero h1{max-width:700px;font-size:clamp(34px,5.5vw,58px);letter-spacing:-1.8px}
+.hero p{max-width:660px;font-size:16px;color:#e2f5f1}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.primary-btn,.secondary-btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:13px 20px;border-radius:12px;text-decoration:none;font-size:13px;font-weight:800;transition:transform .2s,box-shadow .2s,background .2s}
+.primary-btn{background:#fff;color:#075b52;box-shadow:0 8px 22px #002e292c}
+.secondary-btn{border:1px solid #ffffff75;color:white;background:#ffffff12}
+.primary-btn:hover,.secondary-btn:hover{transform:translateY(-2px);box-shadow:0 10px 25px #002e2938}
+.secondary-btn:hover{background:#ffffff25}
+.hero-stats{display:flex;gap:32px;flex-wrap:wrap;margin-top:34px}
+.hero-stats div{display:flex;flex-direction:column;gap:3px}
+.hero-stats strong{font-size:22px;letter-spacing:-.5px}
+.hero-stats span{font-size:11px;color:#d1ebe5}
+main{padding-top:36px}
+.section-heading{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:0 0 22px}
+.eyebrow{font-size:10px;letter-spacing:2px;font-weight:800;color:var(--green)}
+.section-heading h2{font-size:25px;letter-spacing:-.7px;margin:5px 0}
+.section-heading p{font-size:13px;color:var(--muted);margin:0}
+.collection-pill{white-space:nowrap;background:#e3f2ed;color:#17665b;padding:8px 12px;border-radius:99px;font-size:10px;font-weight:800;letter-spacing:.6px}
+.toolbar{background:#fff;padding:14px;border:1px solid var(--line);border-radius:17px;box-shadow:0 5px 20px #154e4510}
+.search input{border-radius:11px;background:#f8fbfa}
+.filters button{padding:10px 14px;transition:.2s}
+.filters button.active{box-shadow:0 4px 12px #087f7033}
+.count{margin:18px 2px 13px}
+.grid{gap:18px}
+.tool{position:relative;overflow:hidden;border-radius:19px;padding:20px;min-height:226px;box-shadow:0 7px 24px rgba(15,76,70,.055);transition:transform .22s,border-color .22s,box-shadow .22s}
+.tool:before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:linear-gradient(90deg,#0b8d7b,#a6d9c8);opacity:0;transition:opacity .2s}
+.tool:hover{transform:translateY(-5px);border-color:#b9d9d0;box-shadow:0 17px 35px rgba(15,76,70,.12)}
+.tool:hover:before{opacity:1}
+.ico{width:48px;height:48px;border-radius:15px;background:linear-gradient(145deg,#e4f5ef,#d6eee7);font-size:24px}
+.tag{font-size:9px;letter-spacing:.3px}
+.tool h2{font-size:17px;letter-spacing:-.25px}
+.tool p{font-size:12.5px;line-height:1.7}
+.launch-btn{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;padding:11px 14px;border-radius:11px;background:#e8f5f1;color:#087365;text-decoration:none;font-size:12px;font-weight:800;transition:.2s}
+.launch-btn:after{content:"↗";font-size:15px}
+.launch-btn:hover{background:var(--green);color:#fff;transform:translateY(-1px)}
+.empty{background:#fff;border:1px dashed var(--line);border-radius:16px}
+footer{margin-top:12px;background:#eaf3f0;padding:34px 18px 38px}
+footer strong{letter-spacing:1.5px}
+.back-top{display:inline-flex;align-items:center;gap:7px;margin-bottom:18px;padding:9px 14px;border:1px solid #c8ddd6;border-radius:99px;color:#17665b;text-decoration:none;font-size:11px;font-weight:800}
+.back-top:hover{background:#dceee8}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){
+ header{padding:22px 17px 35px}.hero{padding-top:37px}.hero h1{letter-spacing:-1px}
+ .hero-stats{gap:20px}.hero-stats strong{font-size:19px}
+ main{padding:27px 14px 40px}.section-heading{align-items:start}.section-heading h2{font-size:22px}
+ .collection-pill{font-size:9px;padding:7px 9px}
+ .grid{grid-template-columns:1fr;gap:13px}.tool{min-height:0;padding:18px}
+ .toolbar{padding:11px}.filters button{flex:1 1 auto}
+ .primary-btn,.secondary-btn{padding:12px 16px}
+}
+
 </style>
 </head>
-<body>
+<body id="top">
 <header>
  <div class="wrap">
   <div class="top">
@@ -41,10 +107,23 @@ footer{text-align:center;padding:25px 18px 34px;color:var(--muted);font-size:12p
   <section class="hero">
    <h1 data-i18n="heading">Your Digital Tools, All in One Place</h1>
    <p data-i18n="intro">Explore a growing collection of free, practical and easy-to-use web applications created by BIDYUTSCREATIONS. Choose a tool and get started.</p>
+   <div class="hero-actions">
+    <a class="primary-btn" href="#toolGrid" data-i18n="explore">Explore All Tools <span>↓</span></a>
+    <a class="secondary-btn" href="https://github.com/bidyutk9" target="_blank" rel="noopener">Visit GitHub <span>↗</span></a>
+   </div>
+   <div class="hero-stats">
+    <div><strong>16+</strong><span data-i18n="statTools">Useful Tools</span></div>
+    <div><strong>03</strong><span data-i18n="statLanguages">Languages</span></div>
+    <div><strong>100%</strong><span data-i18n="statFree">Free to Explore</span></div>
+   </div>
   </section>
  </div>
 </header>
 <main class="wrap">
+ <div class="section-heading">
+  <div><span class="eyebrow">THE COLLECTION</span><h2 data-i18n="collection">Explore the Tools</h2><p data-i18n="collectionIntro">Find the right tool for your everyday tasks, learning and creativity.</p></div>
+  <span class="collection-pill">16 PROJECTS</span>
+ </div>
  <div class="toolbar">
   <div class="search"><input id="search" type="search" data-placeholder="search" placeholder="Search tools..." aria-label="Search tools"></div>
   <div class="filters" id="filters">
@@ -59,71 +138,74 @@ footer{text-align:center;padding:25px 18px 34px;color:var(--muted);font-size:12p
  <p class="count" id="count">Showing 16 tools</p>
  <section class="grid" id="toolGrid" aria-label="Available tools">
   <article class="tool" data-category="utility" data-search="assamese tithi calendar lunar date shraddha festival">
-   <div class="tooltop"><div class="ico">🗓️</div><span class="tag">Assamese Utility</span></div><h2>Assamese Tithi Calculator</h2><p>An Assamese calendar and tithi calculator for lunar dates, Assamese dates, festivals and future annual Shraddha dates.</p><a class="launch" href="https://bidyutk9.github.io/assamese-tithi-calculator/" target="_blank" rel="noopener">Open tool ↗</a>
+   <div class="tooltop"><div class="ico">🗓️</div><span class="tag">Assamese Utility</span></div><h2>Assamese Tithi Calculator</h2><p>An Assamese calendar and tithi calculator for lunar dates, Assamese dates, festivals and future annual Shraddha dates.</p><a class="launch-btn" href="https://bidyutk9.github.io/assamese-tithi-calculator/" target="_blank" rel="noopener">Open tool ↗</a>
   </article>
   <article class="tool" data-category="education" data-search="english learning vocabulary grammar conversation listening pronunciation writing">
-   <div class="tooltop"><div class="ico">📚</div><span class="tag">Education</span></div><h2>English Learning Companion</h2><p>A multilingual learning platform with vocabulary, grammar, conversations, listening, pronunciation and writing practice.</p><a class="launch" href="https://bidyutk9.github.io/english-learning-companion/" target="_blank" rel="noopener">Open tool ↗</a>
+   <div class="tooltop"><div class="ico">📚</div><span class="tag">Education</span></div><h2>English Learning Companion</h2><p>A multilingual learning platform with vocabulary, grammar, conversations, listening, pronunciation and writing practice.</p><a class="launch-btn" href="https://bidyutk9.github.io/english-learning-companion/" target="_blank" rel="noopener">Open tool ↗</a>
   </article>
   <article class="tool" data-category="education" data-search="digital book reader epub pdf txt reading bookmark">
-   <div class="tooltop"><div class="ico">📖</div><span class="tag">Reading</span></div><h2>Digital Book Reader</h2><p>Import and organise books, read TXT, EPUB and PDF files, customise reading themes and fonts, and save bookmarks.</p><a class="launch" href="https://bidyutk9.github.io/digital-book-reader/" target="_blank" rel="noopener">Open tool ↗</a>
+   <div class="tooltop"><div class="ico">📖</div><span class="tag">Reading</span></div><h2>Digital Book Reader</h2><p>Import and organise books, read TXT, EPUB and PDF files, customise reading themes and fonts, and save bookmarks.</p><a class="launch-btn" href="https://bidyutk9.github.io/digital-book-reader/" target="_blank" rel="noopener">Open tool ↗</a>
   </article>
   <article class="tool" data-category="productivity" data-search="grocery list shopping quantities prices compare">
-   <div class="tooltop"><div class="ico">🛒</div><span class="tag">Productivity</span></div><h2>Grocery List</h2><p>Create shopping lists, select items alphabetically, manage quantities, track prices and estimate your grocery budget.</p><a class="launch" href="https://bidyutk9.github.io/grocery-list/" target="_blank" rel="noopener">Open tool ↗</a>
+   <div class="tooltop"><div class="ico">🛒</div><span class="tag">Productivity</span></div><h2>Grocery List</h2><p>Create shopping lists, select items alphabetically, manage quantities, track prices and estimate your grocery budget.</p><a class="launch-btn" href="https://bidyutk9.github.io/grocery-list/" target="_blank" rel="noopener">Open tool ↗</a>
   </article>
   <article class="tool" data-category="health" data-search="ai food nutrition analyzer recognition calories nutrition">
-   <div class="tooltop"><div class="ico">🥗</div><span class="tag">Health & Nutrition</span></div><h2>AI Food Nutrition Analyzer</h2><p>An AI-powered application for food recognition and nutrition tracking.</p><a class="launch" href="https://bidyutk9.github.io/ai-food-nutrition-analyzer/" target="_blank" rel="noopener">Open tool ↗</a>
+   <div class="tooltop"><div class="ico">🥗</div><span class="tag">Health & Nutrition</span></div><h2>AI Food Nutrition Analyzer</h2><p>An AI-powered application for food recognition and nutrition tracking.</p><a class="launch-btn" href="https://bidyutk9.github.io/ai-food-nutrition-analyzer/" target="_blank" rel="noopener">Open tool ↗</a>
   </article>
   <article class="tool" data-category="calculator" data-search="loan emi calculator monthly interest repayment amortization">
-   <div class="tooltop"><div class="ico">💰</div><span class="tag">Calculator</span></div><h2>Loan & EMI Calculator</h2><p>Calculate monthly EMIs, interest and repayments, and compare loans with amortization schedules.</p><a class="launch" href="https://bidyutk9.github.io/loan-emi-calculator/" target="_blank" rel="noopener">Open tool ↗</a>
+   <div class="tooltop"><div class="ico">💰</div><span class="tag">Calculator</span></div><h2>Loan & EMI Calculator</h2><p>Calculate monthly EMIs, interest and repayments, and compare loans with amortization schedules.</p><a class="launch-btn" href="https://bidyutk9.github.io/loan-emi-calculator/" target="_blank" rel="noopener">Open tool ↗</a>
   </article>
   <article class="tool" data-category="calculator" data-search="age date calculator birthday countdown date difference working days">
-   <div class="tooltop"><div class="ico">🎂</div><span class="tag">Calculator</span></div><h2>Age & Date Calculator</h2><p>Calculate exact age, date differences, days between dates, birthdays, countdowns and working days.</p><a class="launch" href="https://bidyutk9.github.io/age-date-calculator/" target="_blank" rel="noopener">Open tool ↗</a>
+   <div class="tooltop"><div class="ico">🎂</div><span class="tag">Calculator</span></div><h2>Age & Date Calculator</h2><p>Calculate exact age, date differences, days between dates, birthdays, countdowns and working days.</p><a class="launch-btn" href="https://bidyutk9.github.io/age-date-calculator/" target="_blank" rel="noopener">Open tool ↗</a>
   </article>
   <article class="tool" data-category="utility" data-search="qr code generator url text wifi phone email whatsapp logo">
-   <div class="tooltop"><div class="ico">🔳</div><span class="tag">Utility</span></div><h2>Smart QR Code Generator</h2><p>Create custom QR codes for links, text, Wi-Fi, phone, email and WhatsApp. Customise and download PNG or SVG.</p><a class="launch" href="https://bidyutk9.github.io/smart-qr-code-generator/" target="_blank" rel="noopener">Open tool ↗</a>
+   <div class="tooltop"><div class="ico">🔳</div><span class="tag">Utility</span></div><h2>Smart QR Code Generator</h2><p>Create custom QR codes for links, text, Wi-Fi, phone, email and WhatsApp. Customise and download PNG or SVG.</p><a class="launch-btn" href="https://bidyutk9.github.io/smart-qr-code-generator/" target="_blank" rel="noopener">Open tool ↗</a>
   </article>
   <article class="tool" data-category="productivity" data-search="social post maker facebook instagram youtube thumbnail design">
-   <div class="tooltop"><div class="ico">🎨</div><span class="tag">Creator Tool</span></div><h2>Social Post Maker</h2><p>Create social media designs for Facebook, Instagram, YouTube thumbnails and more.</p><a class="launch" href="https://bidyutk9.github.io/social-post-maker/" target="_blank" rel="noopener">Open tool ↗</a>
+   <div class="tooltop"><div class="ico">🎨</div><span class="tag">Creator Tool</span></div><h2>Social Post Maker</h2><p>Create social media designs for Facebook, Instagram, YouTube thumbnails and more.</p><a class="launch-btn" href="https://bidyutk9.github.io/social-post-maker/" target="_blank" rel="noopener">Open tool ↗</a>
   </article>
   <article class="tool" data-category="productivity" data-search="personal expense tracker income expenses budget reports">
-   <div class="tooltop"><div class="ico">📊</div><span class="tag">Finance</span></div><h2>Personal Expense Tracker</h2><p>Manage income, expenses, budgets and personal financial reports.</p><a class="launch" href="https://bidyutk9.github.io/personal-expense-tracker/" target="_blank" rel="noopener">Open tool ↗</a>
+   <div class="tooltop"><div class="ico">📊</div><span class="tag">Finance</span></div><h2>Personal Expense Tracker</h2><p>Manage income, expenses, budgets and personal financial reports.</p><a class="launch-btn" href="https://bidyutk9.github.io/personal-expense-tracker/" target="_blank" rel="noopener">Open tool ↗</a>
   </article>
   <article class="tool" data-category="productivity" data-search="smart invoice generator business freelancer gst invoice print download">
-   <div class="tooltop"><div class="ico">🧾</div><span class="tag">Business</span></div><h2>Smart Invoice Generator</h2><p>Create, calculate, save, print and download professional invoices with configurable GST options.</p><a class="launch" href="https://bidyutk9.github.io/smart-invoice-generator/" target="_blank" rel="noopener">Open tool ↗</a>
+   <div class="tooltop"><div class="ico">🧾</div><span class="tag">Business</span></div><h2>Smart Invoice Generator</h2><p>Create, calculate, save, print and download professional invoices with configurable GST options.</p><a class="launch-btn" href="https://bidyutk9.github.io/smart-invoice-generator/" target="_blank" rel="noopener">Open tool ↗</a>
   </article>
   <article class="tool" data-category="utility" data-search="multilingual toolkit Assamese Hindi English text utilities">
-   <div class="tooltop"><div class="ico">🔤</div><span class="tag">Language Utility</span></div><h2>Multilingual Toolkit</h2><p>A collection of text utilities for Assamese, Hindi and English.</p><a class="launch" href="https://bidyutk9.github.io/multilingual-toolkit/" target="_blank" rel="noopener">Open tool ↗</a>
+   <div class="tooltop"><div class="ico">🔤</div><span class="tag">Language Utility</span></div><h2>Multilingual Toolkit</h2><p>A collection of text utilities for Assamese, Hindi and English.</p><a class="launch-btn" href="https://bidyutk9.github.io/multilingual-toolkit/" target="_blank" rel="noopener">Open tool ↗</a>
   </article>
   <article class="tool" data-category="education" data-search="Assamese dictionary English meaning explanation grammar">
-   <div class="tooltop"><div class="ico">📕</div><span class="tag">Language Learning</span></div><h2>Assamese Dictionary</h2><p>Explore Assamese and English words, meanings, Assamese explanations and grammatical information.</p><a class="launch" href="https://bidyutk9.github.io/assamese-dictionary/" target="_blank" rel="noopener">Open tool ↗</a>
+   <div class="tooltop"><div class="ico">📕</div><span class="tag">Language Learning</span></div><h2>Assamese Dictionary</h2><p>Explore Assamese and English words, meanings, Assamese explanations and grammatical information.</p><a class="launch-btn" href="https://bidyutk9.github.io/assamese-dictionary/" target="_blank" rel="noopener">Open tool ↗</a>
   </article>
   <article class="tool" data-category="education" data-search="multilingual quiz hub interactive quiz Assamese Hindi English">
-   <div class="tooltop"><div class="ico">🧠</div><span class="tag">Education</span></div><h2>Multilingual Quiz Hub</h2><p>An interactive quiz and learning platform in Assamese, Hindi and English.</p><a class="launch" href="https://bidyutk9.github.io/multilingual-quiz-hub/" target="_blank" rel="noopener">Open tool ↗</a>
+   <div class="tooltop"><div class="ico">🧠</div><span class="tag">Education</span></div><h2>Multilingual Quiz Hub</h2><p>An interactive quiz and learning platform in Assamese, Hindi and English.</p><a class="launch-btn" href="https://bidyutk9.github.io/multilingual-quiz-hub/" target="_blank" rel="noopener">Open tool ↗</a>
   </article>
   <article class="tool" data-category="education" data-search="personality world multilingual personality test">
-   <div class="tooltop"><div class="ico">🌟</div><span class="tag">Self Discovery</span></div><h2>Personality World</h2><p>A multilingual personality test website for exploring personality traits.</p><a class="launch" href="https://bidyutk9.github.io/personality-world/" target="_blank" rel="noopener">Open tool ↗</a>
+   <div class="tooltop"><div class="ico">🌟</div><span class="tag">Self Discovery</span></div><h2>Personality World</h2><p>A multilingual personality test website for exploring personality traits.</p><a class="launch-btn" href="https://bidyutk9.github.io/personality-world/" target="_blank" rel="noopener">Open tool ↗</a>
   </article>
   <article class="tool" data-category="health" data-search="Assam fit nutrition fitness calorie calculator exercise calories">
-   <div class="tooltop"><div class="ico">🏃</div><span class="tag">Health & Fitness</span></div><h2>Assam Fit & Nutrition</h2><p>Calculate daily calorie needs, track exercise and calories burned, and explore nutrition information.</p><a class="launch" href="https://bidyutk9.github.io/assam-fit-nutrition/" target="_blank" rel="noopener">Open tool ↗</a>
+   <div class="tooltop"><div class="ico">🏃</div><span class="tag">Health & Fitness</span></div><h2>Assam Fit & Nutrition</h2><p>Calculate daily calorie needs, track exercise and calories burned, and explore nutrition information.</p><a class="launch-btn" href="https://bidyutk9.github.io/assam-fit-nutrition/" target="_blank" rel="noopener">Open tool ↗</a>
   </article>
   <div class="empty" id="empty">No tools found. Try another search.</div>
  </section>
 </main>
-<footer><strong>BIDYUTSCREATIONS</strong><br><span data-i18n="tagline">Create • Inspire • Grow</span><br>Created by Bidyut Kalita</footer>
+<footer>
+ <a class="back-top" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ <span data-i18n="backTop">Back to Top</span></a>
+ <strong>BIDYUTSCREATIONS</strong><br><span data-i18n="tagline">Create • Inspire • Grow</span><br>Created by Bidyut Kalita
+</footer>
 <script>
 (() => {
 "use strict";
 const translations={
-en:{heading:"Your Digital Tools, All in One Place",intro:"Explore a growing collection of free, practical and easy-to-use web applications created by BIDYUTSCREATIONS. Choose a tool and get started.",search:"Search tools...",all:"All",calculator:"Calculators",education:"Education",productivity:"Productivity",utility:"Utilities",health:"Health",show:"Showing",tools:"tools",empty:"No tools found. Try another search.",tagline:"Create • Inspire • Grow"},
-as:{heading:"আপোনাৰ সকলো ডিজিটেল সঁজুলি একে ঠাইতে",intro:"BIDYUTSCREATIONS-ৰ দ্বাৰা নিৰ্মিত বিনামূলীয়া, ব্যৱহাৰিক আৰু সহজ ৱেব এপ্লিকেশ্বনসমূহ অন্বেষণ কৰক। এটা সঁজুলি বাছনি কৰি আৰম্ভ কৰক।",search:"সঁজুলি বিচাৰক...",all:"সকলো",calculator:"কেলকুলেটৰ",education:"শিক্ষা",productivity:"উৎপাদনশীলতা",utility:"ইউটিলিটি",health:"স্বাস্থ্য",show:"দেখুওৱা হৈছে",tools:"টা সঁজুলি",empty:"কোনো সঁজুলি পোৱা নগ'ল। আন শব্দৰে বিচাৰক।",tagline:"সৃষ্টি • অনুপ্ৰেৰণা • বিকাশ"},
-hi:{heading:"आपके सभी डिजिटल टूल्स, एक ही जगह",intro:"BIDYUTSCREATIONS द्वारा बनाए गए निःशुल्क, उपयोगी और आसान वेब ऐप्स देखें। कोई टूल चुनें और शुरू करें।",search:"टूल खोजें...",all:"सभी",calculator:"कैलकुलेटर",education:"शिक्षा",productivity:"उत्पादकता",utility:"उपयोगिताएँ",health:"स्वास्थ्य",show:"दिखाए जा रहे हैं",tools:"टूल",empty:"कोई टूल नहीं मिला। दूसरी खोज आज़माएँ।",tagline:"बनाएँ • प्रेरित करें • आगे बढ़ें"}
+en:{explore:"Explore All Tools",statTools:"Useful Tools",statLanguages:"Languages",statFree:"Free to Explore",collection:"Explore the Tools",collectionIntro:"Find the right tool for your everyday tasks, learning and creativity.",backTop:"Back to Top",heading:"Your Digital Tools, All in One Place",intro:"Explore a growing collection of free, practical and easy-to-use web applications created by BIDYUTSCREATIONS. Choose a tool and get started.",search:"Search tools...",all:"All",calculator:"Calculators",education:"Education",productivity:"Productivity",utility:"Utilities",health:"Health",show:"Showing",tools:"tools",empty:"No tools found. Try another search.",tagline:"Create • Inspire • Grow"},
+as:{explore:"সকলো সঁজুলি চাওক",statTools:"উপযোগী সঁজুলি",statLanguages:"ভাষা",statFree:"বিনামূলীয়া",collection:"সঁজুলিসমূহ অন্বেষণ কৰক",collectionIntro:"দৈনন্দিন কাম, শিক্ষা আৰু সৃষ্টিশীলতাৰ বাবে উপযুক্ত সঁজুলি বাছনি কৰক।",backTop:"ওপৰলৈ যাওক",heading:"আপোনাৰ সকলো ডিজিটেল সঁজুলি একে ঠাইতে",intro:"BIDYUTSCREATIONS-ৰ দ্বাৰা নিৰ্মিত বিনামূলীয়া, ব্যৱহাৰিক আৰু সহজ ৱেব এপ্লিকেশ্বনসমূহ অন্বেষণ কৰক। এটা সঁজুলি বাছনি কৰি আৰম্ভ কৰক।",search:"সঁজুলি বিচাৰক...",all:"সকলো",calculator:"কেলকুলেটৰ",education:"শিক্ষা",productivity:"উৎপাদনশীলতা",utility:"ইউটিলিটি",health:"স্বাস্থ্য",show:"দেখুওৱা হৈছে",tools:"টা সঁজুলি",empty:"কোনো সঁজুলি পোৱা নগ'ল। আন শব্দৰে বিচাৰক।",tagline:"সৃষ্টি • অনুপ্ৰেৰণা • বিকাশ"},
+hi:{explore:"सभी टूल देखें",statTools:"उपयोगी टूल",statLanguages:"भाषाएँ",statFree:"मुफ़्त उपयोग",collection:"टूल देखें",collectionIntro:"अपने रोज़मर्रा के काम, सीखने और रचनात्मकता के लिए सही टूल चुनें।",backTop:"ऊपर जाएँ",heading:"आपके सभी डिजिटल टूल्स, एक ही जगह",intro:"BIDYUTSCREATIONS द्वारा बनाए गए निःशुल्क, उपयोगी और आसान वेब ऐप्स देखें। कोई टूल चुनें और शुरू करें।",search:"टूल खोजें...",all:"सभी",calculator:"कैलकुलेटर",education:"शिक्षा",productivity:"उत्पादकता",utility:"उपयोगिताएँ",health:"स्वास्थ्य",show:"दिखाए जा रहे हैं",tools:"टूल",empty:"कोई टूल नहीं मिला। दूसरी खोज आज़माएँ।",tagline:"बनाएँ • प्रेरित करें • आगे बढ़ें"}
 };
 let language="en",category="all";
 const cards=[...document.querySelectorAll(".tool")],search=document.getElementById("search");
 function applyLanguage(lang){
  language=lang;document.documentElement.lang=lang;
  document.querySelectorAll("[data-lang]").forEach(b=>b.classList.toggle("active",b.dataset.lang===lang));
- document.querySelectorAll("[data-i18n]").forEach(el=>el.textContent=translations[lang][el.dataset.i18n]);
+ document.querySelectorAll("[data-i18n]").forEach(el=>{if(translations[lang][el.dataset.i18n])el.textContent=translations[lang][el.dataset.i18n];});
  search.placeholder=translations[lang].search;
  document.querySelectorAll("[data-filter]").forEach(b=>b.textContent=translations[lang][b.dataset.filter]);
  filterCards();
