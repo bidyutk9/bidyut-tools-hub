@@ -36,6 +36,14 @@ footer{margin-top:12px;text-align:center;padding:34px 18px 38px;background:#eaf3
 .back-top{display:inline-flex;align-items:center;gap:7px;margin-bottom:18px;padding:9px 14px;border:1px solid #c8ddd6;border-radius:99px;color:#17665b;text-decoration:none;font-size:11px;font-weight:800}.back-top:hover{background:#dceee8}
 @media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){header{padding:22px 17px 35px}.hero{padding-top:37px}.hero h1{letter-spacing:-1px}.hero-stats{gap:20px}.hero-stats strong{font-size:19px}main{padding:27px 14px 40px}.section-heading{align-items:start}.section-heading h2{font-size:22px}.collection-pill{font-size:9px;padding:7px 9px}.grid{grid-template-columns:1fr;gap:13px}.tool{min-height:0;padding:18px}.toolbar{padding:11px;align-items:stretch}.search{max-width:none}.filters{width:100%}.filters button{flex:1 1 auto}.primary-btn{padding:12px 16px}}
+
+.site-footer{margin-top:12px;text-align:center;padding:38px 18px 34px;background:linear-gradient(180deg,#edf6f2,#e5f0ec);color:var(--muted);font-size:12px;line-height:1.8;border-top:1px solid var(--line)}
+.footer-brand{font-size:15px;font-weight:800;letter-spacing:2.2px;color:var(--green2);margin-top:2px}
+.footer-tagline{font-size:12px;font-weight:600;color:#4c7770;margin:3px 0 8px}
+.footer-credit{font-size:12px;color:var(--ink);margin:0}
+.footer-rule{width:54px;height:2px;border-radius:3px;background:#8fc7b8;margin:17px auto 12px}
+.footer-copyright{font-size:11px;font-weight:700;color:#42635d;margin:0 0 5px}
+.footer-note{max-width:650px;margin:0 auto;font-size:10px;color:#718680;line-height:1.6}
 </style>
 </head>
 <body id="top">
@@ -84,7 +92,15 @@ footer{margin-top:12px;text-align:center;padding:34px 18px 38px;background:#eaf3
   <div class="empty" id="empty">No tools found. Try another search.</div>
  </section>
 </main>
-<footer><a class="back-top" href="#top">↑ <span data-i18n="backTop">Back to Top</span></a><br><strong>BIDYUTSCREATIONS</strong><br><span data-i18n="tagline">Create • Inspire • Grow</span><br>Created by Bidyut Kalita</footer>
+<footer class="site-footer">
+ <a class="back-top" href="#top">↑ <span data-i18n="backTop">Back to Top</span></a>
+ <div class="footer-brand">BIDYUTSCREATIONS</div>
+ <p class="footer-tagline" data-i18n="tagline">Create • Inspire • Grow</p>
+ <p class="footer-credit">Created by Bidyut Kalita</p>
+ <div class="footer-rule"></div>
+ <p class="footer-copyright">© <span id="copyright-year"></span> Bidyut Kalita. All Rights Reserved.</p>
+ <p class="footer-note">The original website design, branding and content are protected by copyright. Third-party libraries and materials remain subject to their respective licences.</p>
+</footer>
 <script>
 (() => {
 "use strict";
@@ -112,7 +128,7 @@ function applyLanguage(lang){
 document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>applyLanguage(b.dataset.lang)));
 document.querySelectorAll("[data-filter]").forEach(b=>b.addEventListener("click",()=>{category=b.dataset.filter;document.querySelectorAll("[data-filter]").forEach(x=>x.classList.toggle("active",x===b));filterCards();}));
 search.addEventListener("input",filterCards);
-applyLanguage("en");
+applyLanguage("en");\ndocument.getElementById("copyright-year").textContent = new Date().getFullYear();
 })();
 </script>
 </body>
